@@ -1,0 +1,50 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Fulanito",
+      "email": "admin@test.com",
+      "password": "123456",
+      "role": "admin"
+    },
+    {
+      "id": 2,
+      "name": "Peranito",
+      "email": "user@test.com",
+      "password": "123456",
+      "role": "visitor"
+    },
+    {
+      "id": "7f88",
+      "name": "Sultanito",
+      "email": "hola@123.com",
+      "password": "123456",
+      "role": "visitor"
+    },
+    {
+      "id": "5a50",
+      "email": "hola@456.com",
+      "name": "Jose Miguel",
+      "password": "123456",
+      "role": "visitor"
+    }
+  ],
+  "tasks": [
+    {
+      "id": 1,
+      "owner": "Fulanito",
+      "title": "asdf",
+      "category": "asdf",
+      "priority": "Urgent",
+      "status": "pending"
+    },
+    {
+      "id": "c7f4",
+      "owner": "hola@123.com",
+      "title": "1234",
+      "category": "Literature",
+      "priority": "High",
+      "status": "Complete"
+    }
+  ]
+}

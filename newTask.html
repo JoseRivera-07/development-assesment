@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="style.css">
+    <title>Document</title>
+</head>
+<body>
+    <main>
+            <section class="container">
+                <h2>New Task</h2>
+                <form id="newTask-form"> 
+
+                    <div class="col-auto">
+                        <label for="inputPassword6" class="col-form-label">Title</label>
+                    </div>
+                    <div class="col-auto">
+                        <input id="title" type="text" class="form-control" aria-describedby="passwordHelpInline"> <br>
+                    </div>
+
+                    <div class="col-auto">
+                        <label for="">Category</label>
+                    </div>
+                    <select class="form-select" aria-label="Default select example">
+                        <option selected>Category</option>
+                        <option value="1">Mathematics</option>
+                        <option value="2">Physic</option>
+                        <option value="3">History</option>
+                        <option value="4">Computer Science</option>
+                        <option value="5">Literature</option>
+                    </select><br>
+
+                    <div class="col-auto">
+                        <label for="">Priority</label>
+                    </div>
+                    <select class="form-select" aria-label="Default select example">
+                        <option selected>Priority</option>
+                        <option value="1">Low</option>
+                        <option value="2">Medium</option>
+                        <option value="3">High</option>
+                    </select><br>
+
+                    <div class="col-auto">
+                        <label for="">Status</label>
+                    </div>
+
+                    <select class="form-select" aria-label="Default select example">
+                        <option selected>Status</option>
+                        <option value="1">Pending</option>
+                        <option value="2">In Progress</option>
+                        <option value="3">Completed</option>
+                    </select><br>
+
+                    <button type="submit" class="btn btn-primary">Register task</button>
+                    <p id="error"></p>
+                </form>
+            </section>
+        </main>
+</body>
+</html>
